@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Window Seat Finder: Local Coaches Pakistan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🪟 Window Seat Finder</h1>
+    <p class="sub">For local coaches and buses in Pakistan</p>
+
+    <label>Bus seating
+      <select id="layout">
+        <option value="4">2 + 2 (4 seats per row), most coaches</option>
+        <option value="3">2 + 1 (3 seats per row), Business class</option>
+        <option value="5">2 + 3 (5 seats per row), local buses</option>
+      </select>
+    </label>
+
+    <label>Total seats in bus
+      <input type="number" id="total" value="45" min="4" max="80">
+    </label>
+
+    <label>Your seat number
+      <input type="number" id="seat" placeholder="e.g. 13" min="1">
+    </label>
+
+    <div id="result" class="result">Enter your seat number to check.</div>
+
+    <h2>All window seats</h2>
+    <p class="note">Left window (door side) <span class="dot left"></span> &nbsp; Right window <span class="dot right"></span></p>
+    <div id="list" class="list"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
